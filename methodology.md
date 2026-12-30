@@ -21,7 +21,8 @@ Three instances of that rule structure the whole method, each learned the hard w
 `ANTHROPIC_BASE_URL` points the CLI at a local loopback proxy. The proxy records the request's `system`
 field and tool definitions, forwards the request untouched (the CLI's own credentials), and reads the
 response — because the response is the only place model identity lives. A run becomes a capture only if
-the API confirmed serving the requested model (`judge()` in `src/capture.ts`); everything else is
+the API confirmed serving the requested model (`judge()` in `src/capture.ts` of the
+[instrument repo](https://github.com/brewpirate/claude-system-prompt-proxy)); everything else is
 recorded as an exclusion with a reason:
 
 | exclusion | meaning |

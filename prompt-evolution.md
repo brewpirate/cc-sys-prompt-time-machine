@@ -60,7 +60,7 @@ All brackets below are from the verified corpus (full-resolution spine, 1.0.0 �
   the only behavioral content to survive the Harness 80% cut into the 5410B minimum.
 - Owned by a different team than the rest of the prompt (Safeguards; source file carries an
   approval-gate notice) — full inference chain, ownership signature, and the consequence that custom
-  `--system-prompt-file` runs **delete this clause**: see [`prompt-ownership.md`](prompt-ownership.md).
+  `--system-prompt-file` runs **delete this clause**: see [`prompt-ownership.md`](https://github.com/brewpirate/claude-system-prompt-proxy/blob/main/refs/prompt-ownership.md).
 
 ### Sycophancy — `Professional objectivity`
 - Added **exactly 1.0.106** [V]. Text: "Prioritize
@@ -587,7 +587,7 @@ breaks at exactly those points, measured: fable 2.1.104 vs 2.1.105 differed *onl
 
 ## Ongoing tracking workflow
 
-Per CLI release (or cron):
+Per CLI release (or cron), from the instrument repo ([`claude-system-prompt-proxy`](https://github.com/brewpirate/claude-system-prompt-proxy)):
 ```bash
 sandbox/capture-in-docker.sh --latest --keep-tools     # verified, isolated, all default models
 bun run report -m claude-opus-5                        # transitions: sections AND tool definitions

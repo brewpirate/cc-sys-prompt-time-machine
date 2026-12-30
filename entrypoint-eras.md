@@ -5,7 +5,7 @@ builds they have **opposite model reachability**. `-p` forwards whatever `--mode
 given, so today's API happily serves modern models to a 2025 CLI. The interactive TUI resolves
 `--model` through its **built-in catalog first**, and what it does with an unknown id changed four
 times. Every seam below was measured on the wire (capture proxy, request-side), 2026-08-13; causes
-are in `captures-cli/manifest.json` exclusion records.
+are in `capture/cli/manifest.json` exclusion records.
 
 ## The era map
 
@@ -21,7 +21,7 @@ Three seams have dates; only one has a release note:
 
 - **remap → passthrough, 1.0.2 → 1.0.3 (2025-05-22 → 2025-05-23)**: changelog-silent — the
   CHANGELOG jumps from 1.0.1 to 1.0.4. The launch-day substitution behavior lived under 24 hours,
-  and the eight `model-remapped` exclusions naming `claude-opus-4-20250514` are its only record.
+  and the 17 `model-remapped` exclusions naming `claude-opus-4-20250514` are its only record.
 - **opus gate, [1.0.17, 1.0.44] (2025-06-09 → ~2025-06-26)**: changelog-silent. Family-based
   resolution, not catalog lookup — the CLI routes `claude-opus-*` through a plan/availability
   fallback to sonnet-4 while shipping unknown non-opus ids verbatim. Ends by 1.0.50 (opus
@@ -52,6 +52,8 @@ promoted to a capture under the admissibility rules — the run cannot prove the
   so the excluded cells trace the TUI's default-model timeline for free.
 
 ## Reproduce
+
+From the instrument repo, [`claude-system-prompt-proxy`](https://github.com/brewpirate/claude-system-prompt-proxy):
 
 ```bash
 # the silent seam

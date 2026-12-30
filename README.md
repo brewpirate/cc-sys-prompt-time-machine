@@ -2,6 +2,8 @@
 
 Which files are **generated** (edit the generator, never the file) and which are **authored**
 (edit freely). Regeneration overwrites generated files without warning — hand edits to them are lost.
+The generators (`bun run …`), `corpus/` and the capture tool are not in this repo; they live in the
+instrument repo, [`claude-system-prompt-proxy`](https://github.com/brewpirate/claude-system-prompt-proxy).
 
 ## Generated — regenerate, don't edit
 
@@ -17,11 +19,11 @@ Which files are **generated** (edit the generator, never the file) and which are
 | file | what it is |
 | --- | --- |
 | [`prompt-evolution.md`](prompt-evolution.md) | the thematic chart: dated events, eras, findings, standing caveats — evidence-tiered |
-| [`prompt-ownership.md`](prompt-ownership.md) | the Safeguards ownership chain for the security clause |
+| [`prompt-ownership.md`](https://github.com/brewpirate/claude-system-prompt-proxy/blob/main/refs/prompt-ownership.md) | the Safeguards ownership chain for the security clause |
 | [`methodology.md`](methodology.md) | how to trust (and distrust) this corpus: confound catalog, tiers, retraction log |
 | [`entrypoint-eras.md`](entrypoint-eras.md) | which models each CLI era's interactive mode can reach: the remap/passthrough/fallback seams, dated and wire-verified |
 | [`tldr/`](tldr/) | dated public-facing summaries, kept as written |
-| [`../corpus/README.md`](../corpus/README.md) | the research database: schema, design rules, query guide |
+| [`corpus/README.md`](https://github.com/brewpirate/claude-system-prompt-proxy/blob/main/corpus/README.md) | the research database: schema, design rules, query guide |
 
 ## Evidence, not docs
 

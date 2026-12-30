@@ -3,7 +3,7 @@ layout: home
 hero:
   name: CC System Prompt Time Machine
   text: Every Claude Code system prompt, on the wire.
-  tagline: 389 CLI versions × 10 models × two entrypoints — captured byte-exact by a logging proxy, never transcribed by a model. Navigable, diffable, and honest about its holes.
+  tagline: 391 CLI versions × 10 models × two entrypoints — captured byte-exact by a logging proxy, never transcribed by a model. Navigable, diffable, and honest about its holes.
   actions:
     - theme: brand
       text: Diff any two captures
